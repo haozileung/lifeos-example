@@ -7,6 +7,5 @@
     "plan": {
       "disable": true
     }
-  },
-  "plugin": ["opencode-mem"]
+  }
 }
